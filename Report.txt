@@ -1,0 +1,28 @@
+Titanic Survival Prediction - Project Report
+
+1. Model Comparisons and Confusion Matrix Results In this project, 
+four different classification algorithms were implemented: 
+Logistic Regression, Decision Tree, Random Forest, and SGD Classifier. 
+Their performances were evaluated using Confusion Matrices to observe the distribution of True Positives,
+True Negatives, False Positives, and False Negatives.
+
+Logistic Regression: Provided a stable baseline with a balanced error distribution.
+Decision Tree: While fast, it showed signs of potential overfitting on the training data.
+Random Forest: Demonstrated the most robust performance by minimizing False Negatives, which is crucial for survival prediction.
+SGD Classifier: Showed more variance in results, as it is highly sensitive to feature scaling and hyperparameter settings in smaller datasets like Titanic.
+
+2. Metric Selection and Rationale To accurately measure model success, Accuracy and F1-Score were selected as the primary metrics.
+
+Accuracy: Used to measure the overall percentage of correct predictions.
+
+F1-Score: Since the Titanic dataset has a slight class imbalance (fewer survivors than non-survivors), Accuracy alone can be misleading. The F1-Score was chosen because it is the harmonic mean of Precision and Recall. It ensures that the model is performing well in identifying both classes without being biased toward the majority class.
+
+3. Best Model Selection and Justification After comparing all results, Random Forest was selected as the superior model for this task.
+
+Why Random Forest ? 
+1. Ensemble Learning: It combines multiple decision trees to reduce the risk of overfitting,making it more reliable on unseen test data. 
+2. Non-linear Relationships: It effectively captured complex interactions between features such as 
+'Age', 'Sex', and 'Pclass' that linear models might miss. 
+3. Superior Metrics: It consistently achieved the highest F1-Score and the most balanced Confusion Matrix results among the four models.
+
+Selection Process: The choice was made by ranking the models based on their performance on the test set. Random Forest demonstrated the highest stability and generalization capability during the evaluation phase.
